@@ -1,0 +1,16 @@
+{
+  "name": "saucedemo-cypress-framework",
+  "version": "1.0.0",
+  "description": "Cypress E2E test automation framework (Page Object Model) for https://www.saucedemo.com",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:smoke": "cypress run --spec cypress/e2e/login.cy.js,cypress/e2e/e2e-purchase.cy.js"
+  },
+  "keywords": ["cypress", "qa", "automation", "page-object-model", "saucedemo"],
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
